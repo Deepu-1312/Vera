@@ -1,0 +1,1 @@
+{"scope":"merchant","context_id":"m_001","version":3,"payload":{"merchant_id":"m_001","category_slug":"dentists","identity":{"name":"Dr. Meera Dental Clinic","languages":["en","hi"]},"performance":{"current_ctr":2.1,"delta_7d":{"ctr":-0.9}},"offers":[{"title":"Dental Cleaning","price":299}],"customer_aggregate":{"high_risk_adult":124}}}

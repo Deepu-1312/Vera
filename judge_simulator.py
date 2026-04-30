@@ -24,13 +24,13 @@ Author: magicpin AI Challenge Team
 BOT_URL = "https://DeepikaChintamreddy-vera-bot.hf.space"
 
 # Choose your LLM provider: "openai", "anthropic", "gemini", "deepseek", "groq", "ollama", "openrouter"
-LLM_PROVIDER = "groq"
+LLM_PROVIDER = "gemini"
 
 # Your API key (paste your key here)
-LLM_API_KEY = ""  # <-- PUT YOUR API KEY HERE (will be loaded from environment if empty)
+LLM_API_KEY = os.environ.get("LLM_API_KEY", "")  # Set your API key via environment variable
 
 # Model to use (leave empty for default, or specify like "gpt-4o", "claude-3-5-sonnet-20241022", etc.)
-LLM_MODEL = "mixtral-8x7b-32768"  # Current available GROQ model
+LLM_MODEL = "gemini-1.5-flash"  # Gemini 1.5 Flash (stable model)
 
 # For Ollama only: local server URL
 OLLAMA_URL = "http://localhost:11434"
